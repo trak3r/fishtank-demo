@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trak3r.github.io/fishtank-demo/sitemap.xml

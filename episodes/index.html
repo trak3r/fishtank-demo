@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Episodes · Podcast Wiki</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow Condensed:wght@600;700&amp;family=Source Sans 3:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow Condensed:wght@600;700&amp;text=Fish%20Tank%20Podcast%20Fan%20Wiki%20Demo&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Fish Tank Podcast Fan Wiki Demo"/><meta property="og:title" content="Episodes · Podcast Wiki"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Episodes · Podcast Wiki"/><meta name="twitter:description" content="Episodes of The Fish Tank Podcast."/><meta property="og:description" content="Episodes of The Fish Tank Podcast."/><meta property="og:image:alt" content="Episodes of The Fish Tank Podcast."/><meta property="og:image" content="https://fishtank.binlore.wiki/og/mqdefault-e5414d2f.jpg"/><meta property="og:image:url" content="https://fishtank.binlore.wiki/og/mqdefault-e5414d2f.jpg"/><meta name="twitter:image" content="https://fishtank.binlore.wiki/og/mqdefault-e5414d2f.jpg"/><meta property="og:image:type" content="image/jpeg"/><link rel="canonical" href="https://fishtank.binlore.wiki/episodes/"/><meta property="twitter:domain" content="fishtank.binlore.wiki"/><meta property="og:url" content="https://fishtank.binlore.wiki/episodes/"/><meta property="twitter:url" content="https://fishtank.binlore.wiki/episodes/"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Episodes of The Fish Tank Podcast."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://fishtank.binlore.wiki/index.xml"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Episodes","description":"Episodes of The Fish Tank Podcast.","url":"https://fishtank.binlore.wiki/episodes/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://fishtank.binlore.wiki/"},{"@type":"ListItem","position":2,"name":"Episodes","item":"https://fishtank.binlore.wiki/episodes"},{"@type":"ListItem","position":3,"name":"Episodes","item":"https://fishtank.binlore.wiki/episodes/index"}]}]}</script></head><body data-slug="episodes/index"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Fish Tank Podcast <span class="page-title-kind">Fan Wiki Demo</span></a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{let order=[\&quot;episodes\&quot;,\&quot;characters\&quot;,\&quot;subjects\&quot;,\&quot;storylines\&quot;,\&quot;segments\&quot;,\&quot;sponsors\&quot;,\&quot;reviews\&quot;,\&quot;disclaimer\&quot;,\&quot;privacy\&quot;],rootSegment=__name(node=>{let slug=node.slug??\&quot;\&quot;;return!slug.includes(\&quot;/\&quot;)||slug===`${node.slugSegment}/index`?node.slugSegment:\&quot;\&quot;},\&quot;rootSegment\&quot;),segmentA=rootSegment(a),segmentB=rootSegment(b);if(segmentA&amp;&amp;segmentB){let rank=__name(segment=>{let idx=order.indexOf(segment);return idx===-1?order.length:idx},\&quot;rank\&quot;);return rank(segmentA)!==rank(segmentB)?rank(segmentA)-rank(segmentB):a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;})}if(!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder){let isEpisodeA=!!(a.slug&amp;&amp;a.slug.startsWith(\&quot;episodes/\&quot;)),isEpisodeB=!!(b.slug&amp;&amp;b.slug.startsWith(\&quot;episodes/\&quot;));if(isEpisodeA&amp;&amp;isEpisodeB){let episodeDate=__name(node=>{let date=\&quot;\&quot;;node.data&amp;&amp;node.data.date&amp;&amp;(date=typeof node.data.date==\&quot;string\&quot;?node.data.date:node.data.date.toISOString?.()??String(node.data.date));let match=node.slug?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/)||node.displayName?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/)||node.data?.filePath?.match(/\\b\\d{4}-\\d{2}-\\d{2}\\b/);return match?match[0]:date},\&quot;episodeDate\&quot;),dateA=episodeDate(a),dateB=episodeDate(b);if(dateA&amp;&amp;dateB&amp;&amp;dateA!==dateB)return dateB.localeCompare(dateA)}return a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;})}return!a.isFolder&amp;&amp;b.isFolder?1:-1}&quot;,&quot;filterFn&quot;:&quot;node=>!(/^page-\\d+$/.test(node.slugSegment)&amp;&amp;(node.slug??\&quot;\&quot;).startsWith(\&quot;episodes/\&quot;))&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-5" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-7"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div><div class="sidebar-links desktop-only"><div class="sidebar-links-section"><h3 class="sidebar-links-heading">Follow</h3><ul class="sidebar-social-list"><li><a href="https://twitter.com/TheFishTank81" class="sidebar-social-link platform-x" aria-label="X (Twitter)" title="X (Twitter)" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a></li><li><a href="https://instagram.com/thefishtank81?igshid=OGQ5ZDc2ODk2ZA%3D%3D&amp;utm_source=qr" class="sidebar-social-link platform-instagram" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg></a></li><li><a href="https://www.facebook.com/TheFishTank81?mibextid=2JQ9oc" class="sidebar-social-link platform-facebook" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></a></li><li><a href="https://www.youtube.com/@thefishtankpodcast" class="sidebar-social-link platform-youtube" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a></li></ul></div><div class="sidebar-links-section"><h3 class="sidebar-links-heading">Listen On</h3><ul class="sidebar-feed-list"><li><a href="https://podcasts.apple.com/us/podcast/id1409148022?mt=2&amp;ls=1" class="sidebar-feed-link platform-apple-podcasts" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10.5" r="2.1" fill="currentColor"></circle><path d="M12 13.7c-1.4 0-2.3 1-2.2 2.4l.6 5.1c.1.9.7 1.5 1.6 1.5s1.5-.6 1.6-1.5l.6-5.1c.1-1.4-.8-2.4-2.2-2.4z" fill="currentColor"></path><path d="M8.11 14.39a5.5 5.5 0 1 1 7.78 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path><path d="M5.49 17.01a9.2 9.2 0 1 1 13.02 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg><span class="sidebar-feed-label">Apple Podcasts</span></a></li><li><a href="https://open.spotify.com/show/6AzNxQz72wdBGzQ9sLCAMk" class="sidebar-feed-link platform-spotify" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg><span class="sidebar-feed-label">Spotify</span></a></li><li><a href="https://www.iheart.com/podcast/1324-the-fish-tank-miami-dolph-31089866/" class="sidebar-feed-link platform-iheart" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="1.5" fill="currentColor"></circle><path d="M12 12v8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"></path><path d="M8.5 13.8a4.8 4.8 0 0 1 0-6.8M15.5 7a4.8 4.8 0 0 1 0 6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><path d="M12 20.5S4.5 15.4 3.3 9.7C2.5 5.9 5.3 3 8.4 3c1.6 0 2.9.8 3.6 2 .7-1.2 2-2 3.6-2 3.1 0 5.9 2.9 5.1 6.7-1.2 5.7-8.7 10.8-8.7 10.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path></svg><span class="sidebar-feed-label">iHeartRadio</span></a></li><li><a href="https://www.youtube.com/@thefishtankpodcast" class="sidebar-feed-link platform-youtube" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg><span class="sidebar-feed-label">YouTube</span></a></li><li><a href="https://castbox.fm/channel/The-Fish-Tank%3A-Miami-Dolphins-Tales-From-The-Deep-id4964897?country=us" class="sidebar-feed-link platform-castbox" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8 20.8 6.9v10.2L12 22.2 3.2 17.1V6.9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M8 10.5v3M10.7 8v8M13.3 9.2v5.6M16 7.5v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg><span class="sidebar-feed-label">Castbox</span></a></li><li><a href="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/de20900c-d3fc-4719-9950-aea90021bdfc/425c04a0-dacc-4f8b-84ee-aea90021be05/podcast.rss" class="sidebar-feed-link platform-rss" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.199 24C19.199 13.467 10.533 4.8 0 4.8V0c13.165 0 24 10.835 24 24h-4.801zM3.291 17.415c1.814 0 3.293 1.479 3.293 3.295 0 1.813-1.485 3.29-3.301 3.29C1.47 24 0 22.526 0 20.71s1.475-3.294 3.291-3.295zM15.909 24h-4.665c0-6.169-5.075-11.245-11.244-11.245V8.09c8.727 0 15.909 7.184 15.909 15.91z"></path></svg><span class="sidebar-feed-label">RSS Feed</span></a></li></ul></div></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Episodes</a></div></nav><p class="article-title">Episodes</p></div></div><div class="popover-hint"><article class><h1 id="episodes">Episodes<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#episodes" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>All the shows in case you missed one.</p>
+<p class="episodes-stats"><span class="episodes-stats-rule" aria-hidden="true"></span><span><strong>82</strong> shows</span><span class="episodes-stats-dot" aria-hidden="true">✦</span><span><strong>~79</strong> hours</span><span class="episodes-stats-rule" aria-hidden="true"></span></p>
+<div class="episodes-grid" id="episodes-grid">
+<div class="episode-card" data-status="ingested" data-title="will the miami dolphins win another game this season?" data-date="2026-12-16"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-12-16" data-slug="episodes/2026-12-16"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/8-DBJKpW7Eg/mqdefault.jpg" alt="Will the Miami Dolphins Win Another Game This Season?" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">35m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-12-16">Wed, Dec 16, 2026</time></div><h3 class="episode-card-title" id="will-the-miami-dolphins-win-another-game-this-season"><a href="../episodes/2026-12-16" class="internal internal alias" data-slug="episodes/2026-12-16">Will the Miami Dolphins Win Another Game This Season?</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#will-the-miami-dolphins-win-another-game-this-season" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The DolphinsTalk crossover crew — Seth Levit, O.J. McDuffie, and Mike Oliva — gather days after Miami's gutting 29-23 loss to Chicago, where Jeff Hafley's fourth-and-nine gamble…</p><div class="episode-card-footer"><a href="../episodes/2026-12-16" class="episode-card-cta internal" data-slug="episodes/2026-12-16">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="malik willis returns: is he still miami's qb of the future? / fish tank live" data-date="2026-12-11"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-12-11" data-slug="episodes/2026-12-11"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/8QWI0KybGMs/mqdefault.jpg" alt="Malik Willis Returns: Is He Still Miami's QB of the Future? / Fish Tank LIVE" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 6m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-12-11">Fri, Dec 11, 2026</time></div><h3 class="episode-card-title" id="malik-willis-returns-is-he-still-miamis-qb-of-the-future--fish-tank-live"><a href="../episodes/2026-12-11" class="internal internal alias" data-slug="episodes/2026-12-11">Malik Willis Returns: Is He Still Miami's QB of the Future? / Fish Tank LIVE</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#malik-willis-returns-is-he-still-miamis-qb-of-the-future--fish-tank-live" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">Lifelong superfan Joe Bailey steals the room with stories from 57 years and 499 games — including the 'never leave early' rule passed to his son — while the panel wrestles with…</p><div class="episode-card-footer"><a href="../episodes/2026-12-11" class="episode-card-cta internal" data-slug="episodes/2026-12-11">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="o.j. mcduffie's birthday bash brings out the dolphins legends! / fish tank live" data-date="2026-12-05"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-12-05" data-slug="episodes/2026-12-05"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/y3rfNJnMZH4/mqdefault.jpg" alt="O.J. McDuffie's Birthday Bash Brings Out the Dolphins Legends! / Fish Tank LIVE" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 14m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-12-05">Sat, Dec 5, 2026</time></div><h3 class="episode-card-title" id="oj-mcduffies-birthday-bash-brings-out-the-dolphins-legends--fish-tank-live"><a href="../episodes/2026-12-05" class="internal internal alias" data-slug="episodes/2026-12-05">O.J. McDuffie's Birthday Bash Brings Out the Dolphins Legends! / Fish Tank LIVE</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#oj-mcduffies-birthday-bash-brings-out-the-dolphins-legends--fish-tank-live" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">O.J. McDuffie thought it was just another Wednesday night Dolphins show — instead, he got a 57th birthday ambush. Seth Levit and the Fish Tank crew surprised Juice with a parade…</p><div class="episode-card-footer"><a href="../episodes/2026-12-05" class="episode-card-cta internal" data-slug="episodes/2026-12-05">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="are the wheels falling off the dolphins' rebuild?" data-date="2026-12-02"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-12-02" data-slug="episodes/2026-12-02"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/qncudHsU6dc/mqdefault.jpg" alt="Are the Wheels Falling Off the Dolphins' Rebuild?" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">21m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-12-02">Wed, Dec 2, 2026</time></div><h3 class="episode-card-title" id="are-the-wheels-falling-off-the-dolphins-rebuild"><a href="../episodes/2026-12-02" class="internal internal alias" data-slug="episodes/2026-12-02">Are the Wheels Falling Off the Dolphins' Rebuild?</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#are-the-wheels-falling-off-the-dolphins-rebuild" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank x DolphinsTalk crossover reacts to Miami’s 1-10 slide and loss to the Jets by splitting the team into a developing defense and a regressing offense. Mike Oliva…</p><div class="episode-card-footer"><a href="../episodes/2026-12-02" class="episode-card-cta internal" data-slug="episodes/2026-12-02">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="miami dolphins drop the ball on offense" data-date="2026-11-26"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-26" data-slug="episodes/2026-11-26"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/L9UyBrHMRQM/mqdefault.jpg" alt="Miami Dolphins Drop the Ball on Offense" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">39m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-26">Thu, Nov 26, 2026</time></div><h3 class="episode-card-title" id="miami-dolphins-drop-the-ball-on-offense"><a href="../episodes/2026-11-26" class="internal internal alias" data-slug="episodes/2026-11-26">Miami Dolphins Drop the Ball on Offense</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#miami-dolphins-drop-the-ball-on-offense" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">This Fish Tank x DolphinsTalk crossover opens on Miami's 26-9 loss in Buffalo that dropped the Dolphins to 1-9, and O.J. McDuffie turns the first half into a catching masterclass…</p><div class="episode-card-footer"><a href="../episodes/2026-11-26" class="episode-card-cta internal" data-slug="episodes/2026-11-26">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="battered, bruised and still fighting! can miami survive buffalo? / fish tank live" data-date="2026-11-20"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-20" data-slug="episodes/2026-11-20"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/8omGvpYUd9A/mqdefault.jpg" alt="Battered, Bruised and STILL Fighting! Can Miami Survive Buffalo? / Fish Tank LIVE" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 11m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-20">Fri, Nov 20, 2026</time></div><h3 class="episode-card-title" id="battered-bruised-and-still-fighting-can-miami-survive-buffalo--fish-tank-live"><a href="../episodes/2026-11-20" class="internal internal alias" data-slug="episodes/2026-11-20">Battered, Bruised and STILL Fighting! Can Miami Survive Buffalo? / Fish Tank LIVE</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#battered-bruised-and-still-fighting-can-miami-survive-buffalo--fish-tank-live" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank reacts to Miami's injury avalanche at defensive tackle and previews a Buffalo Bills matchup that could expose the depleted front against Josh Allen and James Cook…</p><div class="episode-card-footer"><a href="../episodes/2026-11-20" class="episode-card-cta internal" data-slug="episodes/2026-11-20">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="the tanking debate gets heated: should dolphins fans root for losses?" data-date="2026-11-17"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-17" data-slug="episodes/2026-11-17"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/MdQPgvCdNIQ/mqdefault.jpg" alt="The Tanking Debate Gets HEATED: Should Dolphins Fans Root for Losses?" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">42m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-17">Tue, Nov 17, 2026</time></div><h3 class="episode-card-title" id="the-tanking-debate-gets-heated-should-dolphins-fans-root-for-losses"><a href="../episodes/2026-11-17" class="internal internal alias" data-slug="episodes/2026-11-17">The Tanking Debate Gets HEATED: Should Dolphins Fans Root for Losses?</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-tanking-debate-gets-heated-should-dolphins-fans-root-for-losses" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank x DolphinsTalk crossover debates whether Dolphins fans should root for losses with Miami at 1-8, with Seth Levit rejecting the tanking label and O.J. McDuffie…</p><div class="episode-card-footer"><a href="../episodes/2026-11-17" class="episode-card-cta internal" data-slug="episodes/2026-11-17">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="is kyle mccord the answer? dolphins lose malik willis to injury / fish tan live" data-date="2026-11-12"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-12" data-slug="episodes/2026-11-12"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/bWGWRPxQYEU/mqdefault.jpg" alt="Is Kyle McCord the Answer? Dolphins Lose Malik Willis to Injury / Fish Tan LIVE" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 15m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-12">Thu, Nov 12, 2026</time></div><h3 class="episode-card-title" id="is-kyle-mccord-the-answer-dolphins-lose-malik-willis-to-injury--fish-tan-live"><a href="../episodes/2026-11-12" class="internal internal alias" data-slug="episodes/2026-11-12">Is Kyle McCord the Answer? Dolphins Lose Malik Willis to Injury / Fish Tan LIVE</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#is-kyle-mccord-the-answer-dolphins-lose-malik-willis-to-injury--fish-tan-live" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">With Miami at 1-7, Seth Levit, OJ McDuffie, Mike Oliva, Chris Perkins and Sevach work through a brutal injury week: Malik Willis heading to IR with a 'core' injury and possible…</p><div class="episode-card-footer"><a href="../episodes/2026-11-12" class="episode-card-cta internal" data-slug="episodes/2026-11-12">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="are we making too many excuses for malik willis? / fish tank x dolphinstalk crossover" data-date="2026-11-11"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-11" data-slug="episodes/2026-11-11"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/9hIukE4pL2g/mqdefault.jpg" alt="Are We Making Too Many Excuses for Malik Willis? / Fish Tank x DolphinsTalk Crossover" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">46m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-11">Wed, Nov 11, 2026</time></div><h3 class="episode-card-title" id="are-we-making-too-many-excuses-for-malik-willis--fish-tank-x-dolphinstalk-crossover"><a href="../episodes/2026-11-11" class="internal internal alias" data-slug="episodes/2026-11-11">Are We Making Too Many Excuses for Malik Willis? / Fish Tank x DolphinsTalk Crossover</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#are-we-making-too-many-excuses-for-malik-willis--fish-tank-x-dolphinstalk-crossover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank and DolphinsTalk reunite with the Dolphins at 1-7 to debate whether Malik Willis is a long-term answer or a bridge quarterback. The panel also reacts to Zach…</p><div class="episode-card-footer"><a href="../episodes/2026-11-11" class="episode-card-cta internal" data-slug="episodes/2026-11-11">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="ollie gordon's penalty sparks heated dolphins debate! / fish tank x dolphinstalk crossover" data-date="2026-11-03"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-11-03" data-slug="episodes/2026-11-03"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/ohJi3lpWr9I/mqdefault.jpg" alt="Ollie Gordon's Penalty Sparks HEATED Dolphins Debate! / Fish Tank x DolphinsTalk Crossover" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">40m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-11-03">Tue, Nov 3, 2026</time></div><h3 class="episode-card-title" id="ollie-gordons-penalty-sparks-heated-dolphins-debate--fish-tank-x-dolphinstalk-crossover"><a href="../episodes/2026-11-03" class="internal internal alias" data-slug="episodes/2026-11-03">Ollie Gordon's Penalty Sparks HEATED Dolphins Debate! / Fish Tank x DolphinsTalk Crossover</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ollie-gordons-penalty-sparks-heated-dolphins-debate--fish-tank-x-dolphinstalk-crossover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">On a Fish Tank x DolphinsTalk crossover recorded the day after Miami blew a 13-3 halftime lead in a 21-point second-half collapse to New England, Seth Levit, O.J. McDuffie and…</p><div class="episode-card-footer"><a href="../episodes/2026-11-03" class="episode-card-cta internal" data-slug="episodes/2026-11-03">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="are the dolphins for real or just playing dress up? / fish tank live halloween special" data-date="2026-10-30"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-30" data-slug="episodes/2026-10-30"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/9oZlpC4gnFg/mqdefault.jpg" alt="Are the Dolphins FOR REAL or Just Playing Dress Up? / Fish Tank LIVE Halloween Special" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 13m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-30">Fri, Oct 30, 2026</time></div><h3 class="episode-card-title" id="are-the-dolphins-for-real-or-just-playing-dress-up--fish-tank-live-halloween-special"><a href="../episodes/2026-10-30" class="internal internal alias" data-slug="episodes/2026-10-30">Are the Dolphins FOR REAL or Just Playing Dress Up? / Fish Tank LIVE Halloween Special</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#are-the-dolphins-for-real-or-just-playing-dress-up--fish-tank-live-halloween-special" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank LIVE Halloween special celebrates Miami's first win in a 1-5 season while asking whether the Dolphins are becoming real or just playing dress-up. The panel breaks…</p><div class="episode-card-footer"><a href="../episodes/2026-10-30" class="episode-card-cta internal" data-slug="episodes/2026-10-30">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="victory monday! dolphins get first win of the season / fishtank x dolphinstalk crossover" data-date="2026-10-27"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-27" data-slug="episodes/2026-10-27"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/PxG8KXUoarw/mqdefault.jpg" alt="Victory Monday! Dolphins Get First Win of the Season / FishTank x DolphinsTalk Crossover" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">32m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-27">Tue, Oct 27, 2026</time></div><h3 class="episode-card-title" id="victory-monday-dolphins-get-first-win-of-the-season--fishtank-x-dolphinstalk-crossover"><a href="../episodes/2026-10-27" class="internal internal alias" data-slug="episodes/2026-10-27">Victory Monday! Dolphins Get First Win of the Season / FishTank x DolphinsTalk Crossover</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#victory-monday-dolphins-get-first-win-of-the-season--fishtank-x-dolphinstalk-crossover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank x DolphinsTalk crossover celebrates Miami's first win of 2026, a 28-25 victory over the New York Jets that gives Jeff Hafley his first win as head coach. O.J…</p><div class="episode-card-footer"><a href="../episodes/2026-10-27" class="episode-card-cta internal" data-slug="episodes/2026-10-27">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="it's jets week. the dolphins have no more excuses." data-date="2026-10-22"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-22" data-slug="episodes/2026-10-22"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/H9xcmksmRtg/mqdefault.jpg" alt="It's Jets Week. The Dolphins Have No More Excuses." width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 30m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-22">Thu, Oct 22, 2026</time></div><h3 class="episode-card-title" id="its-jets-week-the-dolphins-have-no-more-excuses"><a href="../episodes/2026-10-22" class="internal internal alias" data-slug="episodes/2026-10-22">It's Jets Week. The Dolphins Have No More Excuses.</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#its-jets-week-the-dolphins-have-no-more-excuses" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank previews Jets Week with Seth Levit, OJ McDuffie, Mike Oliva, Sevach, and Chad Van Horn as the winless Dolphins prepare for a winnable division game. The panel covers…</p><div class="episode-card-footer"><a href="../episodes/2026-10-22" class="episode-card-cta internal" data-slug="episodes/2026-10-22">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="the dolphins have a special teams problem...and it's getting worse / fish tank x dolphinstalk" data-date="2026-10-20"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-20" data-slug="episodes/2026-10-20"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/LA7Rb6MeHg0/mqdefault.jpg" alt="The Dolphins Have a Special Teams Problem...And It's Getting Worse / Fish Tank x DolphinsTalk" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">39m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-20">Tue, Oct 20, 2026</time></div><h3 class="episode-card-title" id="the-dolphins-have-a-special-teams-problemand-its-getting-worse--fish-tank-x-dolphinstalk"><a href="../episodes/2026-10-20" class="internal internal alias" data-slug="episodes/2026-10-20">The Dolphins Have a Special Teams Problem...And It's Getting Worse / Fish Tank x DolphinsTalk</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-dolphins-have-a-special-teams-problemand-its-getting-worse--fish-tank-x-dolphinstalk" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">On a bye-week Fish Tank x DolphinsTalk crossover, Seth Levit, OJ McDuffie and DolphinsTalk's Mike Oliva react to Dave Hyde's Substack interview with Hall of Fame special-teams…</p><div class="episode-card-footer"><a href="../episodes/2026-10-20" class="episode-card-cta internal" data-slug="episodes/2026-10-20">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="can the dolphins actually turn the season around? / fish tank live" data-date="2026-10-16"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-16" data-slug="episodes/2026-10-16"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/bwN1XXDLvV4/mqdefault.jpg" alt="Can The Dolphins Actually Turn The Season Around? / Fish Tank Live" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 6m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-16">Fri, Oct 16, 2026</time></div><h3 class="episode-card-title" id="can-the-dolphins-actually-turn-the-season-around--fish-tank-live"><a href="../episodes/2026-10-16" class="internal internal alias" data-slug="episodes/2026-10-16">Can The Dolphins Actually Turn The Season Around? / Fish Tank Live</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#can-the-dolphins-actually-turn-the-season-around--fish-tank-live" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank crew opens the Dolphins' bye week at 0-5 by debating Jeff Hafley's self-scouting priorities, special-teams blunders, Malik Willis's check-down problem, and whether…</p><div class="episode-card-footer"><a href="../episodes/2026-10-16" class="episode-card-cta internal" data-slug="episodes/2026-10-16">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="the harsh malik willis truth dolphins fans need to hear" data-date="2026-10-14"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-14" data-slug="episodes/2026-10-14"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/RNCoSCtkaOc/mqdefault.jpg" alt="The Harsh Malik Willis Truth Dolphins Fans Need to Hear" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">38m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-14">Wed, Oct 14, 2026</time></div><h3 class="episode-card-title" id="the-harsh-malik-willis-truth-dolphins-fans-need-to-hear"><a href="../episodes/2026-10-14" class="internal internal alias" data-slug="episodes/2026-10-14">The Harsh Malik Willis Truth Dolphins Fans Need to Hear</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-harsh-malik-willis-truth-dolphins-fans-need-to-hear" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">A Fish Tank x DolphinsTalk crossover in which Seth Levit, OJ McDuffie and Mike Oliva deliver the uncomfortable verdict on a 0-5 Dolphins team: Malik Willis is playing like the…</p><div class="episode-card-footer"><a href="../episodes/2026-10-14" class="episode-card-cta internal" data-slug="episodes/2026-10-14">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="the dolphins are 0-4… so why are juice &amp; bo so optimistic? / fish tank x out to pasture" data-date="2026-10-08"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-08" data-slug="episodes/2026-10-08"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/1yhGwDsfK8Y/mqdefault.jpg" alt="The Dolphins Are 0-4… So Why Are Juice &amp; Bo So Optimistic? / Fish Tank x Out to Pasture" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">30m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-08">Thu, Oct 8, 2026</time></div><h3 class="episode-card-title" id="the-dolphins-are-0-4-so-why-are-juice--bo-so-optimistic--fish-tank-x-out-to-pasture"><a href="../episodes/2026-10-08" class="internal internal alias" data-slug="episodes/2026-10-08">The Dolphins Are 0-4… So Why Are Juice &amp; Bo So Optimistic? / Fish Tank x Out to Pasture</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-dolphins-are-0-4-so-why-are-juice--bo-so-optimistic--fish-tank-x-out-to-pasture" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">In the first Out to Pasture x Fish Tank crossover, former Dolphins defensive lineman Kim Bokamper and Fish Tank co-host/former Dolphins receiver O.J. McDuffie break down Miami's…</p><div class="episode-card-footer"><a href="../episodes/2026-10-08" class="episode-card-cta internal" data-slug="episodes/2026-10-08">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="are dolphins fans giving up on malik willis too soon? / fish tank x dolphinstalk crossover" data-date="2026-10-07"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-10-07" data-slug="episodes/2026-10-07"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/JgwXHfB50iw/mqdefault.jpg" alt="Are Dolphins Fans Giving Up on Malik Willis Too Soon? / Fish Tank x DolphinsTalk Crossover" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">28m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-10-07">Wed, Oct 7, 2026</time></div><h3 class="episode-card-title" id="are-dolphins-fans-giving-up-on-malik-willis-too-soon--fish-tank-x-dolphinstalk-crossover"><a href="../episodes/2026-10-07" class="internal internal alias" data-slug="episodes/2026-10-07">Are Dolphins Fans Giving Up on Malik Willis Too Soon? / Fish Tank x DolphinsTalk Crossover</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#are-dolphins-fans-giving-up-on-malik-willis-too-soon--fish-tank-x-dolphinstalk-crossover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank x DolphinsTalk crossover pushes back on the idea that Miami Dolphins fans have seen enough to move on from Malik Willis after an 0-4 start. Seth Levit, O.J…</p><div class="episode-card-footer"><a href="../episodes/2026-10-07" class="episode-card-cta internal" data-slug="episodes/2026-10-07">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="life without de’von achane / fish tank x dolphinstalk crossover" data-date="2026-09-29"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-29" data-slug="episodes/2026-09-29"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/-POgTLBZIeQ/mqdefault.jpg" alt="Life Without De’Von Achane / Fish Tank x DolphinsTalk Crossover" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">26m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-29">Tue, Sep 29, 2026</time></div><h3 class="episode-card-title" id="life-without-devon-achane--fish-tank-x-dolphinstalk-crossover"><a href="../episodes/2026-09-29" class="internal internal alias" data-slug="episodes/2026-09-29">Life Without De’Von Achane / Fish Tank x DolphinsTalk Crossover</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#life-without-devon-achane--fish-tank-x-dolphinstalk-crossover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank x DolphinsTalk crossover reacts to De'Von Achane's season-ending ACL tear after a competitive loss to the Chiefs, breaking down the RB rotation (Gordon, Wright…</p><div class="episode-card-footer"><a href="../episodes/2026-09-29" class="episode-card-cta internal" data-slug="episodes/2026-09-29">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="where's the pass rush? hafley, chop &amp; the dolphins' defensive problems / fish tank live" data-date="2026-09-25"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-25" data-slug="episodes/2026-09-25"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/qzsxEFrQdiQ/mqdefault.jpg" alt="Where's the Pass Rush? Hafley, Chop &amp; the Dolphins' Defensive Problems / Fish Tank LIVE" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 11m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-25">Fri, Sep 25, 2026</time></div><h3 class="episode-card-title" id="wheres-the-pass-rush-hafley-chop--the-dolphins-defensive-problems--fish-tank-live"><a href="../episodes/2026-09-25" class="internal internal alias" data-slug="episodes/2026-09-25">Where's the Pass Rush? Hafley, Chop &amp; the Dolphins' Defensive Problems / Fish Tank LIVE</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#wheres-the-pass-rush-hafley-chop--the-dolphins-defensive-problems--fish-tank-live" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">Two games into the Sullivan-Hafley era, the Fish Tank crew dissects Miami's nonexistent pass rush, Chop Robinson's return, and a special teams unit in crisis. The panel…</p><div class="episode-card-footer"><a href="../episodes/2026-09-25" class="episode-card-cta internal" data-slug="episodes/2026-09-25">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="sure, it's bad...but these ain't the 2019 dolphins / fish tank x dolphinstalk crossover" data-date="2026-09-22"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-22" data-slug="episodes/2026-09-22"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/SdRH7L50ak4/mqdefault.jpg" alt="Sure, It's Bad...But These Ain't the 2019 Dolphins / Fish Tank x DolphinsTalk Crossover" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">44m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-22">Tue, Sep 22, 2026</time></div><h3 class="episode-card-title" id="sure-its-badbut-these-aint-the-2019-dolphins--fish-tank-x-dolphinstalk-crossover"><a href="../episodes/2026-09-22" class="internal internal alias" data-slug="episodes/2026-09-22">Sure, It's Bad...But These Ain't the 2019 Dolphins / Fish Tank x DolphinsTalk Crossover</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#sure-its-badbut-these-aint-the-2019-dolphins--fish-tank-x-dolphinstalk-crossover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">In the second Fish Tank x DolphinsTalk crossover, Seth Levit, OJ McDuffie, and Mike Oliva dismantle 0-2 panic by contrasting the 2026 'cleansing' roster with the 2019 intentional…</p><div class="episode-card-footer"><a href="../episodes/2026-09-22" class="episode-card-cta internal" data-slug="episodes/2026-09-22">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="fish tank iconic: the game we needed / the dolphins first game back after 9/11 (audio documentary)" data-date="2026-09-15"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-15" data-slug="episodes/2026-09-15"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/DtY4XDSfvmE/mqdefault.jpg" alt="Fish Tank Iconic: The Game We Needed / The Dolphins First Game Back After 9/11 (Audio Documentary)" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 28m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-15">Tue, Sep 15, 2026</time></div><h3 class="episode-card-title" id="fish-tank-iconic-the-game-we-needed--the-dolphins-first-game-back-after-911-audio-documentary"><a href="../episodes/2026-09-15" class="internal internal alias" data-slug="episodes/2026-09-15">Fish Tank Iconic: The Game We Needed / The Dolphins First Game Back After 9/11 (Audio Documentary)</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#fish-tank-iconic-the-game-we-needed--the-dolphins-first-game-back-after-911-audio-documentary" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">Fish Tank Iconic debuts with a 25th-anniversary audio documentary on the Dolphins' first game after 9/11 — an 18-15 win over the Raiders at Pro Player Stadium on September 23…</p><div class="episode-card-footer"><a href="../episodes/2026-09-15" class="episode-card-cta internal" data-slug="episodes/2026-09-15">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="jay fiedler returns! dolphins-raiders then &amp; now + malik willis set to make miami debut" data-date="2026-09-12"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-12" data-slug="episodes/2026-09-12"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/kVGHyKqjohs/mqdefault.jpg" alt="Jay Fiedler Returns! Dolphins-Raiders Then &amp; Now + Malik Willis Set to Make Miami Debut" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">1h 7m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-12">Sat, Sep 12, 2026</time></div><h3 class="episode-card-title" id="jay-fiedler-returns-dolphins-raiders-then--now--malik-willis-set-to-make-miami-debut"><a href="../episodes/2026-09-12" class="internal internal alias" data-slug="episodes/2026-09-12">Jay Fiedler Returns! Dolphins-Raiders Then &amp; Now + Malik Willis Set to Make Miami Debut</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#jay-fiedler-returns-dolphins-raiders-then--now--malik-willis-set-to-make-miami-debut" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank Podcast launches the 2026 regular season with former Dolphins quarterback Jay Fiedler joining the panel to preview the Dolphins-Raiders opener and reflect on the…</p><div class="episode-card-footer"><a href="../episodes/2026-09-12" class="episode-card-cta internal" data-slug="episodes/2026-09-12">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+<div class="episode-card" data-status="ingested" data-title="which dolphins roster move caught our attention? / fish tank x dolphinstalk crossover" data-date="2026-09-02"><div class="episode-card-media"><a class="episode-card-media-link internal" href="../episodes/2026-09-02" data-slug="episodes/2026-09-02"><img class="episode-card-thumb" src="https://i.ytimg.com/vi/yopA3RhsiVk/mqdefault.jpg" alt="Which Dolphins Roster Move Caught Our Attention? / Fish Tank X DolphinsTalk Crossover" width="320" height="180" loading="lazy" decoding="async"/></a><span class="episode-card-duration">33m</span></div><div class="episode-card-body"><div class="episode-card-date"><time datetime="2026-09-02">Wed, Sep 2, 2026</time></div><h3 class="episode-card-title" id="which-dolphins-roster-move-caught-our-attention--fish-tank-x-dolphinstalk-crossover"><a href="../episodes/2026-09-02" class="internal internal alias" data-slug="episodes/2026-09-02">Which Dolphins Roster Move Caught Our Attention? / Fish Tank X DolphinsTalk Crossover</a><a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#which-dolphins-roster-move-caught-our-attention--fish-tank-x-dolphinstalk-crossover" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3><p class="episode-card-excerpt">The Fish Tank x DolphinsTalk crossover kicks off the regular season with Seth Levit, OJ McDuffie, and Mike Oliva each picking the roster move that caught their eye: Mike chooses…</p><div class="episode-card-footer"><a href="../episodes/2026-09-02" class="episode-card-cta internal" data-slug="episodes/2026-09-02">Watch or read the recap <span aria-hidden="true">→</span></a></div></div></div>
+</div>
+<nav class="episodes-pagination" aria-label="Episodes pages"><span class="episodes-pagination-link episodes-pagination-prevnext is-disabled" aria-disabled="true">← Previous</span><span class="episodes-pagination-link is-current" aria-current="page" aria-label="Page 1">1</span><a class="episodes-pagination-link internal alias" href="../episodes/page-2" aria-label="Page 2" data-slug="episodes/page-2">2</a><a class="episodes-pagination-link internal alias" href="../episodes/page-3" aria-label="Page 3" data-slug="episodes/page-3">3</a><a class="episodes-pagination-link internal alias" href="../episodes/page-4" aria-label="Page 4" data-slug="episodes/page-4">4</a><a class="episodes-pagination-link episodes-pagination-prevnext internal alias" href="../episodes/page-2" rel="next" data-slug="episodes/page-2">Next →</a></nav>
+<p class="episodes-pagination-info">Page 1 of 4 (82 shows)</p>
+<style>
+.episodes-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  margin: 1.1rem auto 1.6rem;
+  max-width: 34rem;
+  color: var(--gray);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+
+  strong {
+    color: var(--secondary);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  .episodes-stats-dot {
+    color: var(--secondary);
+    font-size: 0.7rem;
+  }
+}
+/* Real spans for the flanking rules: pseudo-element content quotes get
+   escaped by the pipeline and the declaration is dropped. */
+.episodes-stats-rule {
+  flex: 1;
+  border-top: 1px solid var(--lightgray);
+}
+.episodes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+.episode-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+.episode-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--secondary) 45%, var(--lightgray));
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+.episode-card-media {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--secondary) 18%, var(--light)),
+    color-mix(in srgb, var(--tertiary) 14%, var(--light))
+  );
+  border-bottom: 1px solid var(--lightgray);
+}
+.episode-card-media-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  background: transparent;
+}
+.episode-card-media img {
+  width: 92px;
+  height: 92px;
+  border-radius: 18px;
+  object-fit: contain;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+  transition: transform 0.15s ease;
+}
+.episode-card:hover .episode-card-media img {
+  transform: scale(1.04);
+}
+/* YouTube thumbnails (mqdefault, true 16:9) fill the media area as provided;
+   no hover zoom — that would crop the image. Icon fallback keeps the 92px rule. */
+.episode-card-media img.episode-card-thumb {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: cover;
+}
+.episode-card:hover .episode-card-media img.episode-card-thumb {
+  transform: none;
+}
+.episode-card-duration {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.episode-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.65rem;
+  padding: 1rem 1.1rem 1.1rem;
+}
+.episode-card-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+.episode-card-title {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+.episode-card-title a,
+.episode-card-title a.internal {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--dark);
+}
+.episode-card-title a:hover {
+  color: var(--secondary);
+}
+.episode-card-excerpt {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: var(--darkgray);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+.episode-card-footer {
+  margin-top: auto;
+  padding-top: 0.25rem;
+}
+.episode-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.episode-card-cta:hover {
+  color: var(--tertiary);
+}
+.episodes-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.episodes-pagination-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  box-sizing: border-box;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--lightgray);
+  background: transparent;
+  color: var(--dark);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+a.episodes-pagination-link:hover {
+  background: var(--highlight);
+  color: var(--secondary);
+  border-color: var(--lightgray);
+}
+.episodes-pagination-link.is-current {
+  background: var(--secondary);
+  color: #fff;
+  border-color: var(--secondary);
+  cursor: default;
+}
+.episodes-pagination-link.is-disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+/* Prev/Next are quiet text controls, not boxes: transparent until hovered,
+   with breathing room separating them from the numbered buttons. */
+.episodes-pagination-link.episodes-pagination-prevnext {
+  background: transparent;
+  border-color: transparent;
+  color: var(--secondary);
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+}
+a.episodes-pagination-link.episodes-pagination-prevnext:hover {
+  background: var(--highlight);
+  border-color: transparent;
+  color: var(--secondary);
+}
+.episodes-pagination-link.episodes-pagination-prevnext.is-disabled {
+  background: transparent;
+  border-color: transparent;
+  color: var(--gray);
+  opacity: 0.55;
+}
+.episodes-pagination-prevnext:first-child {
+  margin-right: 0.35rem;
+}
+.episodes-pagination-prevnext:last-child {
+  margin-left: 0.35rem;
+}
+.episodes-pagination-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  box-sizing: border-box;
+  color: var(--gray);
+  user-select: none;
+}
+.episodes-pagination-info {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--gray);
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1000px) {
+  .episodes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .episodes-grid {
+    grid-template-columns: 1fr;
+  }
+  .episode-card-media {
+    aspect-ratio: 16 / 7;
+  }
+}
+</style></article></div><hr/><div class="page-footer"><div class="sidebar-links mobile-only"><div class="sidebar-links-section"><h3 class="sidebar-links-heading">Follow</h3><ul class="sidebar-social-list"><li><a href="https://twitter.com/TheFishTank81" class="sidebar-social-link platform-x" aria-label="X (Twitter)" title="X (Twitter)" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a></li><li><a href="https://instagram.com/thefishtank81?igshid=OGQ5ZDc2ODk2ZA%3D%3D&amp;utm_source=qr" class="sidebar-social-link platform-instagram" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"></path></svg></a></li><li><a href="https://www.facebook.com/TheFishTank81?mibextid=2JQ9oc" class="sidebar-social-link platform-facebook" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></a></li><li><a href="https://www.youtube.com/@thefishtankpodcast" class="sidebar-social-link platform-youtube" aria-label="YouTube" title="YouTube" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a></li></ul></div><div class="sidebar-links-section"><h3 class="sidebar-links-heading">Listen On</h3><ul class="sidebar-feed-list"><li><a href="https://podcasts.apple.com/us/podcast/id1409148022?mt=2&amp;ls=1" class="sidebar-feed-link platform-apple-podcasts" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10.5" r="2.1" fill="currentColor"></circle><path d="M12 13.7c-1.4 0-2.3 1-2.2 2.4l.6 5.1c.1.9.7 1.5 1.6 1.5s1.5-.6 1.6-1.5l.6-5.1c.1-1.4-.8-2.4-2.2-2.4z" fill="currentColor"></path><path d="M8.11 14.39a5.5 5.5 0 1 1 7.78 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path><path d="M5.49 17.01a9.2 9.2 0 1 1 13.02 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg><span class="sidebar-feed-label">Apple Podcasts</span></a></li><li><a href="https://open.spotify.com/show/6AzNxQz72wdBGzQ9sLCAMk" class="sidebar-feed-link platform-spotify" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"></path></svg><span class="sidebar-feed-label">Spotify</span></a></li><li><a href="https://www.iheart.com/podcast/1324-the-fish-tank-miami-dolph-31089866/" class="sidebar-feed-link platform-iheart" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9.5" r="1.5" fill="currentColor"></circle><path d="M12 12v8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"></path><path d="M8.5 13.8a4.8 4.8 0 0 1 0-6.8M15.5 7a4.8 4.8 0 0 1 0 6.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><path d="M12 20.5S4.5 15.4 3.3 9.7C2.5 5.9 5.3 3 8.4 3c1.6 0 2.9.8 3.6 2 .7-1.2 2-2 3.6-2 3.1 0 5.9 2.9 5.1 6.7-1.2 5.7-8.7 10.8-8.7 10.8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path></svg><span class="sidebar-feed-label">iHeartRadio</span></a></li><li><a href="https://www.youtube.com/@thefishtankpodcast" class="sidebar-feed-link platform-youtube" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg><span class="sidebar-feed-label">YouTube</span></a></li><li><a href="https://castbox.fm/channel/The-Fish-Tank%3A-Miami-Dolphins-Tales-From-The-Deep-id4964897?country=us" class="sidebar-feed-link platform-castbox" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8 20.8 6.9v10.2L12 22.2 3.2 17.1V6.9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M8 10.5v3M10.7 8v8M13.3 9.2v5.6M16 7.5v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg><span class="sidebar-feed-label">Castbox</span></a></li><li><a href="https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/de20900c-d3fc-4719-9950-aea90021bdfc/425c04a0-dacc-4f8b-84ee-aea90021be05/podcast.rss" class="sidebar-feed-link platform-rss" target="_blank" rel="noopener noreferrer"><svg class="sidebar-links-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.199 24C19.199 13.467 10.533 4.8 0 4.8V0c13.165 0 24 10.835 24 24h-4.801zM3.291 17.415c1.814 0 3.293 1.479 3.293 3.295 0 1.813-1.485 3.29-3.301 3.29C1.47 24 0 22.526 0 20.71s1.475-3.294 3.291-3.295zM15.909 24h-4.665c0-6.169-5.075-11.245-11.244-11.245V8.09c8.727 0 15.909 7.184 15.909 15.91z"></path></svg><span class="sidebar-feed-label">RSS Feed</span></a></li></ul></div></div></div></div><a class="binlore-ribbon" href="https://binlore.wiki/" target="_blank" rel="noopener noreferrer">Made with Binlore</a><footer class><ul class="footer-links"><li><a href="../privacy"><span>Privacy</span></a></li></ul><p class="footer-disclaimer"><strong>Disclaimer:</strong> Unofficial, non-commercial fan documentation. Not affiliated with, endorsed by, or sponsored by the Miami Dolphins, the NFL, or The Fish Tank Podcast hosts. Names, trademarks, and media belong to their owners and appear here under fair use (17 U.S.C. § 107). <a href="../disclaimer">Read full disclaimer</a>.</p></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script type="application/javascript" data-persist="true">
+document.addEventListener("nav", () => {
+  const host = window.location.hostname
+  document.querySelectorAll("iframe[data-twitch-video]").forEach((frame) => {
+    const id = frame.getAttribute("data-twitch-video")
+    if (!id) return
+    const src = "https://player.twitch.tv/?video=" + encodeURIComponent(id) + "&parent=" + encodeURIComponent(host) + "&autoplay=false"
+    if (frame.getAttribute("src") !== src) frame.setAttribute("src", src)
+  })
+})
+
+// Rundown/highlight timestamps: seek the embedded YouTube player in-page
+// instead of navigating to YouTube. Falls back to reloading the embed at
+// ?start= when the player has not signalled ready (lazy load, no JS API).
+// Ready means the player itself posted onReady — the iframe load event
+// fires before the YouTube API inside it can accept seek commands, and
+// commands sent in that window are silently dropped.
+const seekReady = new WeakSet()
+function markSeekReady(frame) { seekReady.add(frame) }
+window.addEventListener("message", (event) => {
+  if (!event.data || typeof event.data !== "string" || event.data.indexOf("onReady") === -1) return
+  document.querySelectorAll(".episode-embed-frame").forEach((frame) => {
+    if (frame.contentWindow === event.source) markSeekReady(frame)
+  })
+})
+function formatTwitchTime(total) {
+  const h = Math.floor(total / 3600)
+  const m = Math.floor((total % 3600) / 60)
+  const s = total % 60
+  return (h ? h + "h" : "") + (m ? m + "m" : "") + s + "s"
+}
+const pendingSeeks = new WeakMap()
+function sendSeekTo(frame, seconds) {
+  const win = frame.contentWindow
+  if (!win) return false
+  try {
+    const origin = new URL(frame.src).origin
+    win.postMessage(
+      JSON.stringify({ event: "command", func: "seekTo", args: [seconds, true] }),
+      origin,
+    )
+    return true
+  } catch (err) {
+    return false
+  }
+}
+// Far seeks are silently dropped until the player is actually playing
+// (a paused or just-started player ignores seekTo even though playVideo
+// applies, and even on retries). So: track playerState from infoDelivery
+// messages (1 = playing). While playing, postMessage seeks work instantly
+// (with a pending-seek retry on each infoDelivery until the reported
+// currentTime nears the target). While paused/not ready, the click handler
+// reloads the embed at ?start= instead, which always lands.
+const playerStates = new WeakMap()
+window.addEventListener("message", (event) => {
+  if (!event.data || typeof event.data !== "string" || event.data.indexOf("infoDelivery") === -1)
+    return
+  let info
+  try {
+    info = JSON.parse(event.data)?.info
+  } catch (err) {
+    return
+  }
+  if (!info) return
+  const currentTime = info.currentTime
+  document.querySelectorAll(".episode-embed-frame").forEach((frame) => {
+    if (frame.contentWindow !== event.source) return
+    if (typeof info.playerState === "number") playerStates.set(frame, info.playerState)
+    if (typeof currentTime !== "number") return
+    const pending = pendingSeeks.get(frame)
+    if (!pending) return
+    if (Math.abs(currentTime - pending.seconds) <= 5) {
+      pendingSeeks.delete(frame)
+      return
+    }
+    if (pending.tries > 0) {
+      pending.tries -= 1
+      sendSeekTo(frame, pending.seconds)
+    } else {
+      pendingSeeks.delete(frame)
+    }
+  })
+})
+function seekYoutube(frame, seconds) {
+  const win = frame.contentWindow
+  if (!win) return false
+  try {
+    const origin = new URL(frame.src).origin
+    sendSeekTo(frame, seconds)
+    win.postMessage(JSON.stringify({ event: "command", func: "playVideo", args: [] }), origin)
+    const pending = { seconds, tries: 24 }
+    pendingSeeks.set(frame, pending)
+    setTimeout(() => {
+      if (pendingSeeks.get(frame) === pending) pendingSeeks.delete(frame)
+    }, 15000)
+    return true
+  } catch (err) {
+    return false
+  }
+}
+document.addEventListener("click", (event) => {
+  const target = event.target
+  const link = target && target.closest ? target.closest("a[data-episode-seek]") : null
+  if (!link) return
+  const seconds = parseInt(link.getAttribute("data-episode-seek") || "", 10)
+  if (isNaN(seconds)) return
+  const twitchId = link.getAttribute("data-twitch-video")
+  if (twitchId) {
+    const tframe =
+      document.querySelector('iframe[data-twitch-video="' + twitchId + '"]') ||
+      document.querySelector("iframe[data-twitch-video]")
+    if (!tframe) return
+    event.preventDefault()
+    tframe.scrollIntoView({ behavior: "smooth", block: "center" })
+    try {
+      const base =
+        tframe.src ||
+        "https://player.twitch.tv/?video=" +
+          encodeURIComponent(twitchId) +
+          "&parent=" +
+          encodeURIComponent(window.location.hostname)
+      const url = new URL(base, window.location.href)
+      url.searchParams.set("t", formatTwitchTime(seconds))
+      url.searchParams.set("autoplay", "true")
+      tframe.src = url.toString()
+    } catch (err) {
+      window.open(link.href, "_blank")
+    }
+    return
+  }
+  const videoId = link.getAttribute("data-video-id")
+  if (!videoId) return
+  let frame = null
+  document.querySelectorAll(".episode-embed-frame").forEach((candidate) => {
+    if (!frame && candidate.getAttribute("data-video-id") === videoId) frame = candidate
+  })
+  if (!frame) frame = document.querySelector(".episode-embed-frame")
+  if (!frame) return
+  event.preventDefault()
+  frame.scrollIntoView({ behavior: "smooth", block: "center" })
+  const canSeek =
+    seekReady.has(frame) &&
+    frame.src.indexOf("enablejsapi=1") !== -1 &&
+    playerStates.get(frame) === 1
+  if (canSeek && seekYoutube(frame, seconds)) return
+  seekReady.delete(frame)
+  pendingSeeks.delete(frame)
+  playerStates.delete(frame)
+  try {
+    const url = new URL(frame.src)
+    url.searchParams.set("start", String(seconds))
+    url.searchParams.set("autoplay", "1")
+    url.searchParams.set("enablejsapi", "1")
+    frame.src = url.toString()
+  } catch (err) {
+    window.open(link.href, "_blank")
+  }
+})
+</script><script src="../postscript.js" type="module" data-persist="true"></script></html>
